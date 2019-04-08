@@ -8,10 +8,10 @@ And here is the symbol/emoji legend for all items in this directory:
 
 | Symbol |                                  Meaning                                  |
 |--------|:-------------------------------------------------------------------------:|
-| ✔️      |            Active project, being updated, support is available            |
+| ✅      |            Active project, being updated, support is available            |
 | ⚠️      | Not as active, may not be regularly updated, support may not be available |
 | ☠      |            Abandoned project, you will have to support yourself           |
-| 💰      |       Costs money (hardware ONLY, all software listed here is free)       |
+| 🔜      | Not available for general use (yet)                                       |
 
 
 
